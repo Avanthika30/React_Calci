@@ -1,5 +1,5 @@
 # Ex04 Simple Calculator - React Project
-## Date:14-03-2026
+## Date:06-12-2026
 ## Name : Avanthika.B
 ## Reg No : 212224040039
 
